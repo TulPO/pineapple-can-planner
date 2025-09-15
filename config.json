@@ -1,0 +1,6 @@
+{
+  "WorkingHoursPerDay": 8,
+  "ShiftsPerDay": 1,
+  "OEE": 0.8,
+  "MinCrew": 3
+}
